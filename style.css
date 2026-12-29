@@ -126,7 +126,7 @@ footer {
 .ust-bar {
     display: flex;
     justify-content: space-between;
-    align-items: conter;
+    align-items: center;
     max-width: 800px;
     margin: 0 auto 20px;
 
@@ -135,4 +135,14 @@ footer {
 .logo {
     font-size: 22px;
     font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .ust-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    header h1 {
+        font-size: 28px;
+    }
 }
