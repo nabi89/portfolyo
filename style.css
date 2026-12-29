@@ -122,3 +122,17 @@ footer {
     border-radius: 8px;
     padding: 20px;
 }
+
+.ust-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: conter;
+    max-width: 800px;
+    margin: 0 auto 20px;
+
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
