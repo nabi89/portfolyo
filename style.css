@@ -109,3 +109,16 @@ footer {
   padding: 6px 14px;
   border-radius: 20px;
 }
+.proje-liste {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.proje-kart {
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+}
