@@ -1,1 +1,9 @@
 console.log("Bu mesaj konsolda görünür");
+
+let selamYazisi = document.querySelector("#selam");
+let selamButonu = document.querySelector("#selam-buton");
+
+selamButonu.addEventListener("click", function () {
+    selamYazisi.textContent = "Merhaba! Hoş geldin!";
+    selamButonu.textContent = "Teşekkürler";
+});
