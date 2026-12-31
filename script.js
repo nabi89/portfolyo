@@ -7,3 +7,9 @@ selamButonu.addEventListener("click", function () {
     selamYazisi.textContent = "Merhaba! Hoş geldin!";
     selamButonu.textContent = "Teşekkürler";
 });
+
+let temaButonu = document.querySelector("#tema-buton");
+
+temaButonu.addEventListener("click", function () {
+    document.body.classList.toggle("karanlik");
+});
