@@ -12,9 +12,9 @@ let temaButonu = document.querySelector("#tema-buton");
 
 temaButonu.addEventListener("click", function () {
     document.body.classList.toggle("karanlik");
-if (document.body.classList.contains("karanlik")) {
-    temaButonu.textContent = "Açık mod";
-} else {
-    temaButonu.textContent = "Karanlık mod";
-}    
+    if (document.body.classList.contains("karanlik")) {
+        temaButonu.textContent = "Açık mod";
+    } else {
+        temaButonu.textContent = "Karanlık mod";
+    }    
 });
