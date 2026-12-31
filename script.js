@@ -18,3 +18,13 @@ temaButonu.addEventListener("click", function () {
         temaButonu.textContent = "Karanlık mod";
     }    
 });
+
+let form = document.querySelector("#iletisim-form");
+let formMesaj = document.querySelector("#form-mesaj");
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    let ad = document.querySelector("#ad").value;
+    formMesaj.textContent = "Teşekkürler " + ad + "! Mesajın alındı.";
+    form.reset();
+});
