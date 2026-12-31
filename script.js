@@ -25,6 +25,10 @@ let formMesaj = document.querySelector("#form-mesaj");
 form.addEventListener("submit", function (event) {
     event.preventDefault();
     let ad = document.querySelector("#ad").value;
-    formMesaj.textContent = "Teşekkürler " + ad + "! Mesajın alındı.";
-    form.reset();
+    if (ad=== "") {
+        formMesaj.textContent = "Lütfen adını yaz!";
+    } else {
+        formMesaj.textContent = "Teşekkürler " + ad + "! Mesajın alındı";
+        form.reset();
+    }
 });
