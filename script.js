@@ -48,3 +48,31 @@ for (let beceri of beceriler) {
     li.textContent = beceri;
     beceriListesi.appendChild(li);
 }
+
+let projeler = [
+    {
+        baslik: "İlk Web Sayfam",
+        aciklama: "HTML ile yaptığım ilk web sayfası.",
+        link: "https://nabi89.github.io/ilk-sayfa/",
+        buton: "Projeyi gör"
+    },
+    {
+        baslik:"Portfolyo Sitem",
+        aciklama: "HTML, CSS ve JavaScript ile yaptığım portfolyo sitesi.",
+        link: "https://github.com/nabi89/portfolyo",
+        buton: "Kodu gör"
+    }
+  ];
+
+  let projeListesi = document.querySelector("#proje-listesi");
+
+  for (let proje of projeler) {
+    let kart = document.createElement("div");
+    kart.classList.add("proje-kart");
+    kart.innerHTML = `
+      <h3>${proje.baslik}</h3>
+      <p>${proje.aciklama}</p>
+      <a href="${proje.link}" target="_blank" class="buton">${proje.buton}</a>
+      `;
+      projeListesi.appendChild(kart);
+  }
