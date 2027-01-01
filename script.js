@@ -39,3 +39,12 @@ form.addEventListener("submit", function (event) {
         form.reset();
     }
 });
+
+let beceriler = ["HTML", "CSS", "JavaScript", "Git", "GitHub", "VS Code" , "Flexbox"];
+let beceriListesi = document.querySelector("#beceri-listesi");
+
+for (let beceri of beceriler) {
+    let li = document.createElement("li");
+    li.textContent = beceri;
+    beceriListesi.appendChild(li);
+}
