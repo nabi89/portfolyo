@@ -10,12 +10,19 @@ selamButonu.addEventListener("click", function () {
 
 let temaButonu = document.querySelector("#tema-buton");
 
+if (localStorage.getItem("tema") === "karanlik") {
+    document.body.classList.add("karanlik");
+    temaButonu.textContent = "Açık mod";
+}
+
 temaButonu.addEventListener("click", function () {
     document.body.classList.toggle("karanlik");
     if (document.body.classList.contains("karanlik")) {
         temaButonu.textContent = "Açık mod";
+        localStorage.setItem("tema", "karanlik");
     } else {
         temaButonu.textContent = "Karanlık mod";
+        localStorage.setItem("tema", "acik");
     }    
 });
 
