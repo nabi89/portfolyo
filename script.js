@@ -107,3 +107,17 @@ async function githubGetir() {
 }
 
 githubGetir();
+
+let repoListesi = document.querySelector("#repo-listesi");
+
+async function repolariGetir() {
+  let cevap = await fetch("https://api.github.com/users/nabi89/repos");
+  let repolar = await cevap.json();
+  for (let repo of repolar) {
+    let li = document.createElement("li");
+    li.innerHTML = `<a href="${repo.html_url}" target="_blank">${repo.name}</a>`;
+    repoListesi.appendChild(li);
+  } 
+}
+
+repolariGetir();
