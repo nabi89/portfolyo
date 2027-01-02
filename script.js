@@ -50,11 +50,14 @@ let beceriler = [
   "Flexbox",
 ];
 let beceriListesi = document.querySelector("#beceri-listesi");
-
-for (let beceri of beceriler) {
+function etiketOlustur(beceri) {
   let li = document.createElement("li");
   li.textContent = beceri;
-  beceriListesi.appendChild(li);
+  return li;
+}
+
+for (let beceri of beceriler) {
+  beceriListesi.appendChild(etiketOlustur(beceri));
 }
 
 let projeler = [
