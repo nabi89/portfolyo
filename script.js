@@ -90,3 +90,20 @@ function kartOlustur(proje) {
 for (let proje of projeler) {
   projeListesi.appendChild(kartOlustur(proje));
 }
+
+let githubKutusu = document.querySelector("#github-kutusu");
+
+async function githubGetir() {
+  let cevap = await fetch("https://api.github.com/users/nabi89");
+  let veri = await cevap.json();
+  githubKutusu.innerHTML = `
+    <img src="${veri.avatar_url}" alt="GitHub fotoğrafım" class="github-foto">
+  <div>
+  <p><strong>${veri.name}</strong></p>
+  <p>${veri.bio}</p>
+  <p>GitHub'da <strong>${veri.public_repos}</strong> açık projem var.</p>
+</div>
+`;
+}
+
+githubGetir();

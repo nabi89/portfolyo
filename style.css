@@ -159,3 +159,15 @@ body.karanlik {
 
 body.karanlik section { background-color: #2d2d2d; }
 body.karanlik h2 { color: #e0e0e0; }
+
+#github-kutusu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.github-foto {
+    width: 80px;
+    border-radius: 50%;
+}
